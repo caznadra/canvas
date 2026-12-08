@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canvas Test HTML</title>
+</head>
+<body>
+    <h1>Min Canvas</h1>
+    <canvas id="mittcanvas" width="300" height="200"></canvas>
+    
+    <script>
+		const context = document.getElementById("mittcanvas");
+        const ctx = context.getContext("2d");
+        ctx.moveTo(100, 10);
+        ctx.lineTo(100, 90);
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = "Red";
+        ctx.stroke();
+        ctx.moveTo(150, 10);
+        ctx.lineTo(150, 90);
+        ctx.lineWidth = 2;
+        ctx.stroke();
+        ctx.fillRect(30, 30, 50, 50);
+
+        ctx.moveTo(0,650);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,600);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,550);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,500);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,450);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,400);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,350);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,300);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,250);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,200);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,150);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,100);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,50);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,5);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,-50);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,-100);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,-150);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,-200);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,-250);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+        ctx.moveTo(0,-300);
+        ctx.bezierCurveTo(75, 200, 125, -100, 200, 50);
+        ctx.stroke();
+
+    </script>
+</body>
+</html>
